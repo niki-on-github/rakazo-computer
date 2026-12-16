@@ -16,8 +16,8 @@ USER root
 # unprivileged user-namespace mode (single uid mapping).
 # Every RUN unsets LD_PRELOAD: the base's nss_wrapper needs passwd/group files
 # that only start.sh creates, so user lookups fail at build time.
-ARG APPTAINER_VERSION=v1.6.0
-ARG APPTAINER_SHA256=39f4a8f102e1922a90ba13f8b18fb6a0f8cc20958f5c4e51e1926c728fb337be
+ARG APPTAINER_VERSION=v1.6.1
+ARG APPTAINER_SHA256=e1354c1906e464874c569f1403d9cca52d9e829abd10238344910a4b493e3586
 RUN set -eux; \
   unset LD_PRELOAD; \
   deb="/tmp/apptainer_${APPTAINER_VERSION#v}_amd64.deb"; \
